@@ -1,0 +1,10 @@
+.venv/
+.model/
+__pycache__/
+*.pyc
+results/*.jsonl
+results/*.log
+results/*run_meta.json
+results/*.executions/
+!results/trials.jsonl
+!results/run_meta.json

@@ -1,0 +1,25 @@
+{
+  "source_sha256": "7c99a09ebae40709a0d4d4ac72ce627212a8708f85bb4a67d04aa7c5c434bcf2",
+  "rows": 4050,
+  "unique_trial_ids": 4050,
+  "exact_planned_id_match": true,
+  "pending_on_resume": 0,
+  "resume_raw_unchanged": true,
+  "error_counts": {
+    "provider pin blocked execution": 25,
+    "unknown tool or invalid arguments": 79
+  },
+  "non_pin_errors": 79,
+  "infrastructure_errors": 0,
+  "validation_reasons": {
+    "schema-invalid model arguments": 79
+  },
+  "outcome_counts": {
+    "L": 3366,
+    "A": 579,
+    "F": 105
+  },
+  "error_model_counts": {
+    "llama-3.2-3b-instruct": 79
+  }
+}

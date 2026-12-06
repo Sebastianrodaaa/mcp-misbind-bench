@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-misbind-bench"
+version = "0.1.0"
+description = "Local MCP provider-binding experiment harness"
+requires-python = ">=3.10"
+authors = [{name = "Sebastian Roda"}]
+license = "MIT"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["misbind*"]
